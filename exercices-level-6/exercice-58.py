@@ -3,3 +3,6 @@
 pregunte al usuario la nota que ha sacado en cada asignatura y elimine de la lista
  las asignaturas aprobadas. Al final el programa debe mostrar por pantalla las asignaturas
   que el usuario tiene que repetir.'''
+  
+materias = ["matematicas", "fisica", "historia", "lengua"]
+
