@@ -4,5 +4,17 @@ pregunte al usuario la nota que ha sacado en cada asignatura y elimine de la lis
  las asignaturas aprobadas. Al final el programa debe mostrar por pantalla las asignaturas
   que el usuario tiene que repetir.'''
   
+  
+
+
 materias = ["matematicas", "fisica", "historia", "lengua"]
 
+for materia in materias[:]: # se usa [:] para iterar sobre una copia y poder eliminar elementos de la original si que se salte ninguno
+    nota = int(input(f"cual es tu nota en {materia}? "))
+   
+    if not nota >= 7:
+      continue
+    else:
+      materias.remove(materia)
+
+print(f"tienes que repetir estas materias: {materias}")
